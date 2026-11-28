@@ -1,0 +1,17 @@
+# Node / Vite build outputs
+node_modules/
+dist/
+public/downloads/
+*.tsbuildinfo
+
+# Gradle / Java build caches
+robot-code/build/
+robot-code/.gradle/
+robot-code/.idea/
+robot-code/*.iml
+robot-code/out/
+*.class
+
+# OS / Editor
+.DS_Store
+*.log
